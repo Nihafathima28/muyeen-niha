@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#24151b">
 <title>Muyeen ♡ Niha — A Little Answer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,107 +11,95 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="cinema">
-  <div class="bg"></div>
-  <div class="grain"></div>
-  <div class="stars"></div>
-  <div class="petals" aria-hidden="true"></div>
+<div class="ambient"></div><div class="stars"></div><div id="hearts"></div>
 
-  <header class="topbar">
-    <span>MUYEEN ♡ NIHA</span>
-    <button id="soundBtn" aria-label="Toggle ambient sound">SOUND OFF</button>
-  </header>
+<header class="site-header"><div>MUYEEN <span>♡</span> NIHA</div><div class="gold-line"></div></header>
 
-  <div class="progress"><span id="progressBar"></span></div>
-
-  <main id="story">
-    <section class="scene active" data-scene="0">
-      <div class="content center">
-        <p class="eyebrow">A little answer from Niha</p>
-        <h1>Muyeen <span>♡</span> Niha</h1>
-        <div class="line"></div>
-        <p class="lead">You asked me a question…<br>and I thought you deserved more than just a <em>“yes”.</em></p>
-        <button class="btn next">Come a little closer ↓</button>
-      </div>
-      <small class="hint">A little love letter, made for you</small>
-    </section>
-
-    <section class="scene" data-scene="1">
-      <div class="content letter">
-        <p class="eyebrow">For Muyeen</p>
-        <h2>A love that feels like home.</h2>
-        <p class="love">You are the kind of love that makes my heart feel at home. With you, love feels safe, effortless, and beautifully real. I adore your patience, your kindness, the way you care for me, and all those little things you do that make me feel endlessly special. With you, I can be completely myself, knowing that I am understood, cherished, and protected. You have made me dream of a future I never want to imagine without you. And if I could choose one person to walk through every tomorrow with, through every joy, every challenge, and every little moment in between, it would always, always be you.</p>
-        <button class="ghost next">Keep reading →</button>
-      </div>
-    </section>
-
-    <section class="scene" data-scene="2">
-      <div class="content center">
-        <p class="eyebrow">A little truth</p>
-        <button class="reveal-card card" type="button" aria-expanded="false">
-          <span class="card-front"><small>FOR YOU</small><strong>With My Soul</strong><em>Tap to open</em></span>
-          <span class="card-back"><small>WITH MY SOUL</small><span>I love you neither with my heart nor with my mind.</span><span>My heart might stop,<br>My mind can forget.</span><span>I love you with my <b>soul</b>,<br>because my soul never stops or forgets.</span></span>
-        </button>
-        <button class="next ghost">There's one more →</button>
-      </div>
-    </section>
-
-    <section class="scene" data-scene="3">
-      <div class="content center">
-        <p class="eyebrow">Our little secret</p>
-        <button class="reveal-card card playful" type="button" aria-expanded="false">
-          <span class="card-front"><small>A SECRET WORD</small><strong>Meow You</strong><em>Tap to open</em></span>
-          <span class="card-back"><small>MEOW YOU</small><span class="acrostic"><b>M</b>adly<br><b>E</b>ntirely<br><b>O</b>bsessed<br><b>W</b>ith<br><b>Y</b>ou</span><span class="tiny">A tiny phrase I invented only for You… because ordinary words weren't enough.</span></span>
-        </button>
-        <button class="next ghost">Our beginning →</button>
-      </div>
-    </section>
-
-    <section class="scene" data-scene="4">
-      <div class="content center">
-        <p class="eyebrow">Three dates. One beautiful chapter.</p>
-        <h2>The beginning of forever</h2>
-        <div class="timeline">
-          <article><time>09 AUGUST 2026</time><h3>The day you came to meet me</h3><p>The day everything started feeling a little more real.</p></article>
-          <article><time>22 AUGUST 2026</time><h3>Our first date</h3><p>Our first date, and a memory I'll always keep close to my heart.</p></article>
-          <article><time>30 AUGUST 2026</time><h3>Our engagement</h3><p>The day we say yes to a lifetime together.</p></article>
-        </div>
-        <button class="next ghost">One tiny test →</button>
-      </div>
-    </section>
-
-    <section class="scene" data-scene="5">
-      <div class="content quizbox">
-        <p class="eyebrow">A tiny test</p>
-        <div class="qtop"><span id="prog">01 / 05</span><span>♡</span></div>
-        <h2>How well do you know us?</h2>
-        <div id="quiz"></div>
-      </div>
-    </section>
-
-    <section class="scene proposal" data-scene="6">
-      <div class="content center">
-        <p class="eyebrow">And now, the important part</p>
-        <h2>Muyeen, this is my answer.</h2>
-        <p class="proposal-line">You asked me to be your wife…</p>
-        <p class="proposal-line">So now, after all the little moments, all the laughter, and everything we've begun together…</p>
-        <div class="yes">YES.</div>
-        <p class="choice">I choose you.<br>Today, tomorrow,<br>and every tomorrow after that.</p>
-        <div class="question">And now I have one question for you…</div>
-        <h3>Will you keep choosing me,<br>every single day?</h3>
-        <button class="btn" id="forever">Yes, forever ❤️</button>
-        <div id="settled"><strong>Then it's settled.</strong><p>Forever it is. ❤️</p></div>
-      </div>
-      <footer>With all my love,<br><b>Niha ♡</b></footer>
-    </section>
-  </main>
-
-  <div class="controls">
-    <button id="back">←</button>
-    <button id="pause">Ⅱ</button>
-    <button id="forward">→</button>
+<main>
+<section class="hero section">
+  <div class="hero-inner reveal">
+    <p class="eyebrow">A little answer from Niha</p>
+    <h1>Muyeen <span>♡</span> Niha</h1>
+    <div class="ornament">✦</div>
+    <p class="lead">You asked me a question…<br>and I thought you deserved more than just a <em>“yes”.</em></p>
+    <a class="btn" href="#letter">Come a little closer ↓</a>
   </div>
-</div>
+</section>
+
+<section id="letter" class="section letter">
+  <div class="section-inner reveal">
+    <p class="eyebrow">A little love letter</p>
+    <h2>A love that feels like home.</h2>
+    <p class="love">You are the kind of love that makes my heart feel at home. With you, love feels safe, effortless, and beautifully real. I adore your patience, your kindness, the way you care for me, and all those little things you do that make me feel endlessly special. With you, I can be completely myself, knowing that I am understood, cherished, and protected. You have made me dream of a future I never want to imagine without you. And if I could choose one person to walk through every tomorrow with, through every joy, every challenge, and every little moment in between, it would always, always be you.</p>
+  </div>
+</section>
+
+<section class="section secrets">
+  <div class="section-inner">
+    <div class="section-heading reveal"><p class="eyebrow">Two little secrets</p><h2>Open these when you're ready.</h2></div>
+
+    <button class="love-card reveal" type="button" aria-expanded="false">
+      <span class="card-top"><span>01</span><span>♡</span></span>
+      <span class="card-title">With My Soul</span>
+      <span class="tap">TAP TO OPEN <span>→</span></span>
+      <span class="card-reveal">
+        <span class="mini-title">WITH MY SOUL</span>
+        <span>I love you neither with my heart nor with my mind.</span>
+        <span>My heart might stop,<br>My mind can forget.</span>
+        <span>I love you with my <b>soul</b>,<br>because my soul never stops or forgets.</span>
+        <span class="close-note">Tap again to close</span>
+      </span>
+    </button>
+
+    <button class="love-card reveal" type="button" aria-expanded="false">
+      <span class="card-top"><span>02</span><span>✦</span></span>
+      <span class="card-title">Meow You</span>
+      <span class="tap">TAP TO OPEN <span>→</span></span>
+      <span class="card-reveal">
+        <span class="mini-title">MEOW YOU</span>
+        <span class="acrostic"><b>M</b>adly<br><b>E</b>ntirely<br><b>O</b>bsessed<br><b>W</b>ith<br><b>Y</b>ou</span>
+        <span class="private">A tiny phrase I invented only for You… because ordinary words weren't enough.</span>
+        <span class="close-note">Tap again to close</span>
+      </span>
+    </button>
+  </div>
+</section>
+
+<section class="section beginning">
+  <div class="section-inner">
+    <div class="section-heading center reveal"><p class="eyebrow">Our beginning</p><h2>The beginning of forever</h2><p>Three dates. One beautiful chapter.</p></div>
+    <div class="timeline">
+      <article class="date reveal"><div class="date-mark">01</div><div><time>09 AUGUST 2026</time><h3>The day you came to meet me</h3><p>The day everything started feeling a little more real.</p></div></article>
+      <article class="date reveal"><div class="date-mark">02</div><div><time>22 AUGUST 2026</time><h3>Our first date</h3><p>Our first date, and a memory I'll always keep close to my heart.</p></div></article>
+      <article class="date reveal"><div class="date-mark">03</div><div><time>30 AUGUST 2026</time><h3>Our engagement</h3><p>The day we say yes to a lifetime together.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section quiz-section">
+  <div class="quiz-box reveal">
+    <p class="eyebrow">A tiny game</p><h2>How well do you know us?</h2>
+    <div class="quiz-progress"><span id="progress"></span></div>
+    <div id="quiz"></div>
+  </div>
+</section>
+
+<section class="section final">
+  <div class="final-inner reveal">
+    <p class="eyebrow">The answer you've been waiting for</p>
+    <h2>Muyeen, this is my answer.</h2>
+    <p>You asked me to be your wife…</p>
+    <p>So now, after all the little moments, all the laughter, and everything we've begun together…</p>
+    <div class="yes">YES.</div>
+    <p class="choice">I choose you.<br>Today, tomorrow,<br>and every tomorrow after that.</p>
+    <div class="question">And now I have one question for you…</div>
+    <h3>Will you keep choosing me,<br>every single day?</h3>
+    <button class="btn" id="forever">Yes, forever ❤️</button>
+    <div id="settled"><strong>Then it's settled.</strong><p>Forever it is. ❤️</p></div>
+  </div>
+  <footer>With all my love,<br><b>Niha ♡</b></footer>
+</section>
+</main>
 <script src="script.js"></script>
 </body>
 </html>

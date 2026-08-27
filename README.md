@@ -1,22 +1,14 @@
-# Muyeen ♡ Niha — Cinematic Proposal
+# Muyeen ♡ Niha — Romantic Version 2
 
-This is a static, photo-free romantic proposal experience designed to feel like a short cinematic love letter rather than a normal multi-page website.
+This version returns to a normal elegant scrolling love-letter website. It is NOT a video-style experience.
 
-## Included
-- Full-screen cinematic scenes with soft automatic transitions
-- Manual next/back controls
-- Swipe navigation on mobile
-- Pause/play control
-- Rose-plum/champagne romantic theme
-- Interactive card reveals
-- Original exact proposal content supplied for the project
-- Five-question interactive quiz
-- Final heart/particle celebration
-- No backend, database, login, or photos
-
-## Changes requested
-- Romantic rose/plum background
-- The experience is presented as one continuous short-video-style sequence, not visible website pages
-- Removed the word “UPCOMING” from 30 AUGUST 2026
-- Card 2 now says “only for You”
-- The love-letter paragraph has no “— Niha” signature after it
+Requested changes:
+- Keeps the romantic rose/plum + champagne-gold theme.
+- Returns to a smooth, beautiful scrolling website.
+- The two cards are completely separate with generous spacing.
+- Each card says “TAP TO OPEN” and expands/reveals its message when tapped.
+- Card 2 uses “only for You”.
+- The love letter is for Muyeen and has no “— Niha” immediately after the paragraph.
+- “The beginning of forever” has no “UPCOMING” word.
+- Original requested quiz and final proposal content retained.
+- Responsive for mobile, tablet and desktop.
